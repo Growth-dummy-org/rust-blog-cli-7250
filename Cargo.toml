@@ -1,0 +1,6 @@
+[package]
+name = "rust-blog-cli-7250"
+version = "0.1.1"
+edition = "2021"
+
+[dependencies]
